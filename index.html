@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxEstate - Find Your Dream Property</title>
+  <meta name="description" content="Premium real estate listings. Luxury homes, modern apartments, and prime properties." />
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; min-height: 100vh; display: flex; flex-direction: column; background: #f8fafc; }
+    header { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #e2e8f0; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px); }
+    .header-inner { max-width: 80rem; margin: 0 auto; padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+    .logo { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: #0f172a; font-weight: 700; font-size: 1.25rem; }
+    .logo img { width: 40px; height: 40px; border-radius: 0.5rem; object-fit: cover; }
+    nav { display: flex; gap: 1.5rem; }
+    nav a { font-size: 0.875rem; font-weight: 500; color: #475569; text-decoration: none; }
+    nav a:hover { color: #0f172a; }
+    main { flex: 1; }
+    .hero { position: relative; min-height: 70vh; min-height: 400px; overflow: hidden; display: flex; align-items: center; }
+    .hero-bg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 50%, transparent), url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80') center/cover; }
+    .hero-content { position: relative; z-index: 10; max-width: 80rem; margin: 0 auto; padding: 0 1.5rem; }
+    .hero h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); font-weight: 700; color: white; margin-bottom: 1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+    .hero p { font-size: 1.125rem; color: #e2e8f0; margin-bottom: 2rem; }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.5rem; background: #f59e0b; color: white; font-weight: 600; text-decoration: none; border-radius: 0.5rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+    .btn:hover { background: #d97706; }
+    .section { max-width: 80rem; margin: 0 auto; padding: 4rem 1.5rem; }
+    .section h2 { font-size: 1.875rem; font-weight: 700; color: #0f172a; text-align: center; margin-bottom: 3rem; }
+    .grid-3 { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .card { text-align: center; background: white; border-radius: 0.75rem; padding: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .card h3 { font-weight: 600; color: #0f172a; margin-bottom: 0.5rem; }
+    .card p { color: #475569; font-size: 0.95rem; }
+    footer { background: #0f172a; color: #e2e8f0; padding: 4rem 1.5rem 2rem; margin-top: 4rem; }
+    .footer-inner { max-width: 80rem; margin: 0 auto; text-align: center; }
+    .footer-inner p { font-size: 0.875rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=80&h=80&fit=crop" alt="LuxEstate" />
+        <span>LuxEstate</span>
+      </a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/properties">Properties</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <h1>Find Your Dream Home</h1>
+        <p>Discover luxury properties in prime locations</p>
+        <a href="/properties" class="btn">Explore Properties →</a>
+      </div>
+    </section>
+
+    <section class="section" style="background: white; border-bottom: 1px solid #e2e8f0;">
+      <h2>Why Choose LuxEstate</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Premium Listings</h3>
+          <p>Curated selection of the finest properties in prime locations.</p>
+        </div>
+        <div class="card">
+          <h3>Expert Agents</h3>
+          <p>Experienced professionals dedicated to finding your perfect match.</p>
+        </div>
+        <div class="card">
+          <h3>Prime Locations</h3>
+          <p>Properties in the most sought-after neighborhoods and cities.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 LuxEstate. All rights reserved. Find your dream home.</p>
+    </div>
+  </footer>
+</body>
+</html>
